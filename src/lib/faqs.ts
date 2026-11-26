@@ -11,11 +11,11 @@ export const PRICING_FAQS: Faq[] = [
   },
   {
     q: "What is included in the Starter package?",
-    a: `Starter includes 14 posts a month: 6 videos filmed and edited by our specialist team and 8 carousels. It also includes 15 trial reels a week, a script written for every video, professional editing and an end-of-month analytics report. It is the entry package, from ${AED(PRICE_FROM)} a month.`,
+    a: `Starter includes 14 posts a month, made up of 6 videos filmed and edited by our specialist team and 8 carousels. It also includes a script written for every video, professional editing and an end-of-month analytics report. On top of the posts you get 15 trial reels a week as a free bonus. It is the entry package, from ${AED(PRICE_FROM)} a month.`,
   },
   {
     q: "What is the difference between Growth and Scale?",
-    a: "Growth is 20 posts a month (12 videos filmed and edited by our specialist team and 8 carousels) with 25 trial reels a week, and adds AI-generated content, uploading and scheduling and a monthly strategy call. Scale is 28 posts a month (20 videos and 8 carousels) with 35 trial reels a week, and adds in-depth social media analysis, niche and competitor analysis, a full strategy for your business and a Meta or Google ads campaign, your choice. Both are quoted for your business after the five questions on the pricing page.",
+    a: "Growth is 20 posts a month (12 videos filmed and edited by our specialist team plus 8 carousels) and adds AI-generated content, uploading and scheduling and a monthly strategy call. Scale is 28 posts a month (20 filmed videos plus 8 carousels) and adds in-depth social media analysis, niche and competitor analysis, a full strategy for your business and a Meta or Google ads campaign, your choice. Trial reels are a free bonus on top of the posts: 25 a week on Growth and 35 a week on Scale. Both are quoted for your business after the five questions on the pricing page.",
   },
   {
     q: "Is there a long-term contract?",
@@ -65,7 +65,7 @@ export const SOCIAL_FAQS: Faq[] = [
   },
   {
     q: "How many posts a month do I get?",
-    a: `It follows your package: 14 posts a month on Starter (6 videos, 8 carousels), 20 on Growth (12 videos, 8 carousels) and 28 on Scale (20 videos, 8 carousels), plus 15, 25 or 35 trial reels a week. Stories, captions and reposts are planned around the posts in the monthly calendar.`,
+    a: `It follows your package: 14 posts a month on Starter (6 videos, 8 carousels), 20 on Growth (12 videos, 8 carousels) and 28 on Scale (20 videos, 8 carousels). Trial reels are a free bonus on top of the posts: 15, 25 or 35 a week. Stories, captions and reposts are planned around the posts in the monthly calendar.`,
   },
   {
     q: "Who approves the content before it goes live?",

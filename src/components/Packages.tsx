@@ -68,7 +68,7 @@ export default function Packages() {
             <p className="text-xs uppercase tracking-[0.25em] text-muted">Three packages, one price each</p>
             <ul className="mt-4 divide-y divide-line">
               {PACKAGES.map((p) => (
-                <li key={p.slug} className="flex items-baseline justify-between gap-4 py-3.5">
+                <li key={p.slug} className="flex items-start justify-between gap-4 py-3.5">
                   <span className="display text-2xl">
                     {p.name}
                     {"popular" in p && p.popular && (
@@ -77,7 +77,11 @@ export default function Packages() {
                       </span>
                     )}
                   </span>
-                  <span className="text-sm text-muted">{p.perWeek}</span>
+                  <span className="text-right text-sm text-muted">
+                    <span className="block text-fg">{p.perWeek}</span>
+                    <span className="block text-xs">{p.mix}</span>
+                    <span className="block text-xs text-accent">{p.bonus}</span>
+                  </span>
                 </li>
               ))}
               <li className="flex items-baseline justify-between gap-4 border-b border-line py-3.5">

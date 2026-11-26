@@ -20,9 +20,9 @@ export const metadata: Metadata = {
 
 const ROWS: [string, string, string, string][] = [
   ["Posts a month, in total", "14", "20", "28"],
-  ["Videos filmed & edited by our specialist team", "6", "12", "20"],
-  ["Carousels", "8", "8", "8"],
-  ["Trial reels a week", "15", "25", "35"],
+  ["of which: videos filmed & edited by our specialist team", "6", "12", "20"],
+  ["of which: carousels", "8", "8", "8"],
+  ["Trial reels a week (free bonus, on top of your posts)", "15", "25", "35"],
   ["Script and hook for every video", "Yes", "Yes", "Yes"],
   ["Professional editing, captions, sound", "Yes", "Yes", "Yes"],
   ["End-of-month analytics report", "Yes", "Yes", "Yes"],
@@ -57,13 +57,15 @@ export default function PricingPage() {
             <p className="tag">{p.tagline}{"popular" in p && p.popular ? " · most popular" : ""}</p>
             <h3>{p.name}</h3>
             <p className="price">{p.perWeek}</p>
+            <p className="mix">{p.mix}</p>
             <ul>
               {p.features.map((f) => <li key={f}>{f}</li>)}
             </ul>
+            <p className="bonus"><span>Free bonus</span>{p.bonus}</p>
           </div>
         ))}
       </div>
-      <p><strong>Trial reels:</strong> test versions shown to non-followers first, so we find the hooks that work before they go to your main feed.</p>
+      <p><strong>Trial reels</strong> are a free bonus on every package, on top of your monthly posts: test versions shown to non-followers first, so we find the hooks that work before they go to your main feed.</p>
 
       <h2>Compare the packages</h2>
       <table>
@@ -72,7 +74,7 @@ export default function PricingPage() {
         </thead>
         <tbody>
           {ROWS.map((r) => (
-            <tr key={r[0]}><td>{r[0]}</td><td>{r[1]}</td><td>{r[2]}</td><td>{r[3]}</td></tr>
+            <tr key={r[0]} className={r[0].startsWith("of which") ? "sub" : undefined}><td>{r[0]}</td><td>{r[1]}</td><td>{r[2]}</td><td>{r[3]}</td></tr>
           ))}
         </tbody>
       </table>
@@ -80,7 +82,7 @@ export default function PricingPage() {
       <h2>What drives the price</h2>
       <p>The cost of social media management in Dubai comes down to four things: how many videos are produced, how many shoot days that takes, whether posting and community are handled for you, and how much strategy and analysis sits behind it. {BRAND} prices on exactly those four, which is why we ask before we quote.</p>
       <ul>
-        <li><strong>Volume.</strong> Starter is 14 posts a month: 6 videos filmed and edited by our specialist team and 8 carousels, plus 15 trial reels a week. Growth is 20 posts a month (12 videos, 8 carousels) plus 25 trial reels a week. Scale is 28 posts a month (20 videos, 8 carousels) plus 35 trial reels a week.</li>
+        <li><strong>Volume.</strong> Starter is 14 posts a month: 6 videos filmed and edited by our specialist team plus 8 carousels. Growth is 20 posts a month (12 filmed videos plus 8 carousels). Scale is 28 posts a month (20 filmed videos plus 8 carousels). Trial reels are a free bonus on top of the posts: 15, 25 or 35 a week.</li>
         <li><strong>Production.</strong> On every package the videos are filmed by our specialist team, scripted before the shoot and edited with captions and sound for sound-off viewing.</li>
         <li><strong>Management.</strong> From Growth up we upload and schedule every post, write the captions and hashtags and hold a monthly strategy call with you.</li>
         <li><strong>Analysis and ads.</strong> Scale adds in-depth social media analysis, a niche and competitor study, a full strategy for the business and a Meta or Google ads campaign, your choice.</li>
