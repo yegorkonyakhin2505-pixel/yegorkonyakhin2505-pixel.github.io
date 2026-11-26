@@ -55,7 +55,7 @@ export default function AdsPage() {
       <p>People scroll past anything that looks like an advert. An ad that shows your actual shop, your team and your customers looks like a post from a business they could walk into, and it gives the ad something true to say. Because we film for you every month, your ads get fresh creative every month too.</p>
 
       <h2>Price</h2>
-      <p>Ads management is quoted per business and can be added to any content package. The ad budget itself is separate and paid by you to Meta or Google. Answer five questions on the <Link href="/pricing">pricing page</Link> and we reply within 1 working day.</p>
+      <p>The Scale package includes one ads campaign, on Meta or on Google, your choice. On the other packages, ads management is quoted per business and can be added. The ad budget itself is separate and paid by you to Meta or Google. Answer five questions on the <Link href="/pricing">pricing page</Link> and we reply within 1 working day.</p>
 
       <Faq items={ADS_FAQS} path={PATH} title="Ads questions" />
       <Cta />

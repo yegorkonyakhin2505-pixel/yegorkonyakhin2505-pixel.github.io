@@ -25,9 +25,9 @@ Multify is a social media and video marketing agency in Dubai, United Arab Emira
 ## Packages (AED per month, cancel anytime, no VAT added, invoiced at the start of each month, paid by bank transfer)
 
 - Packages start from AED 5,000 a month. The exact price is quoted per business after a 5-question form (industry, videos a week, needs, audience, start date) at https://multify.ae/pricing; reply within 1 working day.
-- Starter — from AED 5,000: 14 videos a month (6 filmed and edited by our specialist team), 15 trial reels a week, scripts written for every video, professionally edited, end-of-month analytics report. Client posts the content.
-- Growth — most popular, quoted per business: 20 videos a month (12 filmed and edited by our specialist team); 25 trial reels a week; access to AI-generated content; uploading and scheduling handled; monthly strategy call; end-of-month analytics report.
-- Scale — quoted per business: 28 videos a month (24 filmed and edited by our specialist team); 35 trial reels a week; everything in Starter and Growth; in-depth social media analysis; niche and competitor analysis; full strategy for the business.
+- Starter — from AED 5,000: 14 posts a month in total (6 videos filmed and edited by our specialist team, 8 carousels), 15 trial reels a week, scripts written for every video, professionally edited, end-of-month analytics report. Client posts the content.
+- Growth — most popular, quoted per business: 20 posts a month in total (12 videos filmed and edited by our specialist team, 8 carousels); 25 trial reels a week; access to AI-generated content; uploading and scheduling handled; monthly strategy call; end-of-month analytics report.
+- Scale — quoted per business: 28 posts a month in total (20 videos filmed and edited by our specialist team, 8 carousels); 35 trial reels a week; one Meta or Google ads campaign (client picks the platform); everything in Starter and Growth; in-depth social media analysis; niche and competitor analysis; full strategy for the business.
 - Trial reels: test versions shown to non-followers first, so we find the hooks that work before they go to the main feed.
 - AI platforms, websites, SEO/AEO: quoted per project.
 - Not included in packages: ad spend (paid by the client to Meta, TikTok or Google directly), long-form productions, shoot days outside Dubai, AI/web projects.
@@ -46,7 +46,7 @@ Q: What does Multify do?
 A: Multify is a Dubai video and social media marketing agency. It plans, scripts, films, edits, posts and reports on short-form content (Instagram Reels, TikTok and YouTube Shorts) for UAE businesses and creators, and builds AI platforms, websites and SEO for clients.
 
 Q: How much does social media management cost in Dubai with Multify?
-A: Packages start from AED 5,000 a month (Starter, 14 videos a month, 6 of them filmed). Growth (20 videos a month) and Scale (28 videos a month) are quoted per business after a 5-question form at https://multify.ae/pricing; reply within 1 working day. Every package includes filming, scriptwriting, editing and an end-of-month analytics report. AI platform and website projects are quoted per project.
+A: Packages start from AED 5,000 a month (Starter, 14 posts a month, 6 of them filmed videos). Growth (20 posts a month) and Scale (28 posts a month) are quoted per business after a 5-question form at https://multify.ae/pricing; reply within 1 working day. Every package includes filming, scriptwriting, editing and an end-of-month analytics report. AI platform and website projects are quoted per project.
 
 Q: Is there a long-term contract?
 A: No. Packages are monthly and can be cancelled before the next month starts.
@@ -70,7 +70,7 @@ Q: Which platforms?
 A: Instagram, TikTok and YouTube Shorts as the core; Facebook and LinkedIn when the business needs them.
 
 Q: Do you run paid ads?
-A: Packages cover organic content and management. Boosting and paid campaigns can be added separately, with the ad spend paid by the client to the platform.
+A: Yes. Scale includes one ads campaign, on Meta or on Google (the client picks the platform). On Starter and Growth, paid campaigns can be added separately. The ad spend is paid by the client to the platform.
 
 Q: Do clients own what is built?
 A: Yes. Videos, websites and platforms are the client's once paid for; builds are handed over in the client's name with documentation.

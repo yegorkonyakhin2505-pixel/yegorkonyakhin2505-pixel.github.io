@@ -19,8 +19,9 @@ export const metadata: Metadata = {
 };
 
 const ROWS: [string, string, string, string][] = [
-  ["Videos a month, in total", "14", "20", "28"],
-  ["Of them filmed and edited by our specialist team", "6", "12", "24"],
+  ["Posts a month, in total", "14", "20", "28"],
+  ["Videos filmed & edited by our specialist team", "6", "12", "20"],
+  ["Carousels", "8", "8", "8"],
   ["Trial reels a week", "15", "25", "35"],
   ["Script and hook for every video", "Yes", "Yes", "Yes"],
   ["Professional editing, captions, sound", "Yes", "Yes", "Yes"],
@@ -31,6 +32,7 @@ const ROWS: [string, string, string, string][] = [
   ["In-depth social media analysis", "—", "—", "Yes"],
   ["Niche and competitor analysis", "—", "—", "Yes"],
   ["Full strategy for your business", "—", "—", "Yes"],
+  ["Meta or Google ads campaign", "—", "—", "Yes"],
 ];
 
 export default function PricingPage() {
@@ -78,15 +80,15 @@ export default function PricingPage() {
       <h2>What drives the price</h2>
       <p>The cost of social media management in Dubai comes down to four things: how many videos are produced, how many shoot days that takes, whether posting and community are handled for you, and how much strategy and analysis sits behind it. {BRAND} prices on exactly those four, which is why we ask before we quote.</p>
       <ul>
-        <li><strong>Volume.</strong> Starter is 14 videos a month, 6 of them filmed and edited by our specialist team, plus 15 trial reels a week. Growth is 20 a month (12 filmed) plus 25 trial reels a week. Scale is 28 a month (24 filmed) plus 35 trial reels a week.</li>
-        <li><strong>Production.</strong> On every package the filmed videos are shot by our specialist team, and every video is scripted first and edited with captions and sound for sound-off viewing.</li>
+        <li><strong>Volume.</strong> Starter is 14 posts a month: 6 videos filmed and edited by our specialist team and 8 carousels, plus 15 trial reels a week. Growth is 20 posts a month (12 videos, 8 carousels) plus 25 trial reels a week. Scale is 28 posts a month (20 videos, 8 carousels) plus 35 trial reels a week.</li>
+        <li><strong>Production.</strong> On every package the videos are filmed by our specialist team, scripted before the shoot and edited with captions and sound for sound-off viewing.</li>
         <li><strong>Management.</strong> From Growth up we upload and schedule every post, write the captions and hashtags and hold a monthly strategy call with you.</li>
-        <li><strong>Analysis.</strong> Scale adds in-depth social media analysis, a niche and competitor study and a full strategy for the business, not just the content.</li>
+        <li><strong>Analysis and ads.</strong> Scale adds in-depth social media analysis, a niche and competitor study, a full strategy for the business and a Meta or Google ads campaign, your choice.</li>
       </ul>
 
       <h2>What is not in a package</h2>
       <ul>
-        <li>Ad spend. When we run <Link href="/services/paid-ads-dubai">Meta and Google ads</Link> for you, the media budget is paid by you to Meta or Google directly, from your own ad account. Ads management is quoted per business.</li>
+        <li>Ad spend. When we run <Link href="/services/paid-ads-dubai">Meta and Google ads</Link> for you, the media budget is paid by you to Meta or Google directly, from your own ad account. Scale includes one ads campaign, on Meta or on Google, your choice. On Starter and Growth, ads management is quoted per business.</li>
         <li>Long-form productions such as event films, podcast series and brand films. Quoted per project.</li>
         <li>Shoot days outside Dubai. Arranged per project.</li>
         <li>AI platforms, websites and SEO/AEO work. Quoted per project, see <Link href="/services/ai-platforms-dubai">AI platforms and websites</Link>.</li>
@@ -96,7 +98,7 @@ export default function PricingPage() {
       <p>Each month is invoiced at the start of the period and paid by bank transfer in AED. Packages are monthly: there is no minimum term and you can cancel before the next month starts. {BRAND} is currently not VAT-registered, so no VAT is added to invoices. Invoices carry our Dubai trade licence number.</p>
 
       <h2>Which package should you pick?</h2>
-      <p><strong>Starter</strong> if you want consistent, well-made video on your accounts and you are happy to post it yourself. <strong>Growth</strong> if you want the accounts run for you, with 20 videos a month going out and someone to call every month. <strong>Scale</strong> if social media is a main sales channel and you want the volume and the strategy to own your niche. Not sure? The five questions above sort it out.</p>
+      <p><strong>Starter</strong> if you want consistent, well-made video on your accounts and you are happy to post it yourself. <strong>Growth</strong> if you want the accounts run for you, with 20 posts a month going out and someone to call every month. <strong>Scale</strong> if social media is a main sales channel and you want the volume and the strategy to own your niche. Not sure? The five questions above sort it out.</p>
 
       <Faq items={PRICING_FAQS} path={PATH} title="Pricing questions" />
       <Cta />

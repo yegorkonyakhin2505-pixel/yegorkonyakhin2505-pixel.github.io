@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 };
 
 const FAQS: FaqItem[] = [
-  { q: "How much does a video editor for influencers cost in Dubai?", a: `With ${BRAND}, a creator content system starts from ${AED(PRICE_FROM)} a month for 14 videos, 6 of them filmed and edited by our team; 20 videos a month is quoted per creator after five quick questions on the pricing page. Editing-only (you send footage, we cut and caption) is quoted per video or per month depending on volume.` },
+  { q: "How much does a video editor for influencers cost in Dubai?", a: `With ${BRAND}, a creator content system starts from ${AED(PRICE_FROM)} a month for 14 posts, 6 of them videos filmed and edited by our team; 20 posts a month is quoted per creator after five quick questions on the pricing page. Editing-only (you send footage, we cut and caption) is quoted per video or per month depending on volume.` },
   { q: "Can you edit footage I film myself?", a: "Yes. Send raw phone or camera footage through a shared folder; we cut, caption, colour and deliver vertical posts with a hook in the first two seconds. Turnaround is agreed per package." },
   { q: "Do you film creators on location?", a: "Yes. A shoot day in Dubai covers a gym session, a day in the life or a set of talking-heads and usually produces a month of posts. We plan the shot list with you beforehand." },
   { q: "Do I need a permit to post paid brand content in the UAE?", a: "Paid promotion by creators follows UAE Media Council rules, including the advertiser permit requirement and clear labelling of paid content. Confirm the current rules before publishing sponsored posts; this is a summary, not legal advice." },
@@ -77,7 +77,7 @@ export default function CreatorsPage() {
       <div className="box"><p>This is a summary of the rules as we understand them, not legal advice. Confirm current UAE Media Council requirements before publishing sponsored posts.</p></div>
 
       <h2>Pricing</h2>
-      <p>Filming plus editing runs on the same packages as our business clients: from {AED(PRICE_FROM)} a month for 14 videos, 6 of them filmed (Starter), or 20 a month, 12 of them filmed (Growth), with scripts, shoot days, editing and a monthly report included. Editing-only is quoted per video or per month depending on volume. <Link href="/pricing">Find your price</Link>.</p>
+      <p>Filming plus editing runs on the same packages as our business clients: from {AED(PRICE_FROM)} a month for 14 posts, 6 of them filmed videos (Starter), or 20 posts a month, 12 of them filmed videos (Growth), with scripts, shoot days, editing and a monthly report included. Editing-only is quoted per video or per month depending on volume. <Link href="/pricing">Find your price</Link>.</p>
 
       <Faq items={FAQS} path={PATH} title="Creator questions" />
       <Cta text="Send us your handle and what you post. We reply with a content system, a price and a first shoot or edit date." />
