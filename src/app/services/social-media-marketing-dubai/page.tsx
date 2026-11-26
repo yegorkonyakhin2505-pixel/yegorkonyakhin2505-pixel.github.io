@@ -59,9 +59,9 @@ export default function SocialPage() {
       <table>
         <thead><tr><th>Package</th><th>You get</th><th>Best for</th></tr></thead>
         <tbody>
-          <tr><td>Starter</td><td>6 filmed, scripted and edited videos a month, monthly report. You post.</td><td>Consistent video on your feed, posting kept in-house</td></tr>
-          <tr><td>Growth</td><td>3 videos a week, posting and scheduling handled, AI content access, monthly strategy call and report.</td><td>Accounts run for you, three posts a week</td></tr>
-          <tr><td>Scale</td><td>6 videos a week, everything in Growth, social media analysis, niche and competitor study, full strategy.</td><td>Social as a main sales channel</td></tr>
+          <tr><td>Starter</td><td>14 videos a month (6 filmed and edited by our specialist team), 15 trial reels a week, monthly report. You post.</td><td>Consistent video on your feed, posting kept in-house</td></tr>
+          <tr><td>Growth</td><td>20 videos a month (12 filmed), 25 trial reels a week, posting and scheduling handled, AI content access, monthly strategy call and report.</td><td>Accounts run for you, 20 videos a month</td></tr>
+          <tr><td>Scale</td><td>28 videos a month (24 filmed), 35 trial reels a week, everything in Growth, social media analysis, niche and competitor study, full strategy.</td><td>Social as a main sales channel</td></tr>
         </tbody>
       </table>
       <p>Packages start from AED 5,000 a month. The exact price is quoted for your business: answer five questions on the <Link href="/pricing">pricing page</Link> and we reply within 1 working day.</p>

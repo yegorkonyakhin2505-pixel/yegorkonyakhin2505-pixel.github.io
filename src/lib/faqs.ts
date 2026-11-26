@@ -11,11 +11,11 @@ export const PRICING_FAQS: Faq[] = [
   },
   {
     q: "What is included in the Starter package?",
-    a: `Starter includes 6 videos filmed a month by our team, a script written for every video, professional editing and an end-of-month analytics report. It is the entry package, from ${AED(PRICE_FROM)} a month.`,
+    a: `Starter includes 14 videos a month, 6 of them filmed and edited by our specialist team, 15 trial reels a week, a script written for every video, professional editing and an end-of-month analytics report. It is the entry package, from ${AED(PRICE_FROM)} a month.`,
   },
   {
     q: "What is the difference between Growth and Scale?",
-    a: "Growth is 3 videos a week and adds AI-generated content, uploading and scheduling and a monthly strategy call. Scale doubles output to 6 videos a week and adds in-depth social media analysis, niche and competitor analysis and a full strategy for your business. Both are quoted for your business after the five questions on the pricing page.",
+    a: "Growth is 20 videos a month (12 filmed and edited by our specialist team) with 25 trial reels a week, and adds AI-generated content, uploading and scheduling and a monthly strategy call. Scale is 28 videos a month (24 filmed) with 35 trial reels a week, and adds in-depth social media analysis, niche and competitor analysis and a full strategy for your business. Both are quoted for your business after the five questions on the pricing page.",
   },
   {
     q: "Is there a long-term contract?",
@@ -65,7 +65,7 @@ export const SOCIAL_FAQS: Faq[] = [
   },
   {
     q: "How many posts a month do I get?",
-    a: `It follows your package: 6 filmed videos a month on Starter, 3 a week on Growth and 6 a week on Scale. Stories, captions and reposts are planned around the videos in the monthly calendar.`,
+    a: `It follows your package: 14 videos a month on Starter (6 filmed), 20 on Growth (12 filmed) and 28 on Scale (24 filmed), plus 15, 25 or 35 trial reels a week. Stories, captions and reposts are planned around the videos in the monthly calendar.`,
   },
   {
     q: "Who approves the content before it goes live?",

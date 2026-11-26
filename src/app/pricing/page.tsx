@@ -19,8 +19,9 @@ export const metadata: Metadata = {
 };
 
 const ROWS: [string, string, string, string][] = [
-  ["Videos", "6 a month", "3 a week", "6 a week"],
-  ["Filmed by our team", "Yes", "Yes", "Yes"],
+  ["Videos a month, in total", "14", "20", "28"],
+  ["Of them filmed and edited by our specialist team", "6", "12", "24"],
+  ["Trial reels a week", "15", "25", "35"],
   ["Script and hook for every video", "Yes", "Yes", "Yes"],
   ["Professional editing, captions, sound", "Yes", "Yes", "Yes"],
   ["End-of-month analytics report", "Yes", "Yes", "Yes"],
@@ -60,6 +61,7 @@ export default function PricingPage() {
           </div>
         ))}
       </div>
+      <p><strong>Trial reels:</strong> test versions shown to non-followers first, so we find the hooks that work before they go to your main feed.</p>
 
       <h2>Compare the packages</h2>
       <table>
@@ -76,8 +78,8 @@ export default function PricingPage() {
       <h2>What drives the price</h2>
       <p>The cost of social media management in Dubai comes down to four things: how many videos are produced, how many shoot days that takes, whether posting and community are handled for you, and how much strategy and analysis sits behind it. {BRAND} prices on exactly those four, which is why we ask before we quote.</p>
       <ul>
-        <li><strong>Volume.</strong> Starter is 6 filmed videos a month. Growth is 3 a week (about 13 a month). Scale is 6 a week (about 26 a month).</li>
-        <li><strong>Production.</strong> Every video, on every package, is filmed by our team, scripted before the shoot and edited with captions and sound for sound-off viewing.</li>
+        <li><strong>Volume.</strong> Starter is 14 videos a month, 6 of them filmed and edited by our specialist team, plus 15 trial reels a week. Growth is 20 a month (12 filmed) plus 25 trial reels a week. Scale is 28 a month (24 filmed) plus 35 trial reels a week.</li>
+        <li><strong>Production.</strong> On every package the filmed videos are shot by our specialist team, and every video is scripted first and edited with captions and sound for sound-off viewing.</li>
         <li><strong>Management.</strong> From Growth up we upload and schedule every post, write the captions and hashtags and hold a monthly strategy call with you.</li>
         <li><strong>Analysis.</strong> Scale adds in-depth social media analysis, a niche and competitor study and a full strategy for the business, not just the content.</li>
       </ul>
@@ -94,7 +96,7 @@ export default function PricingPage() {
       <p>Each month is invoiced at the start of the period and paid by bank transfer in AED. Packages are monthly: there is no minimum term and you can cancel before the next month starts. {BRAND} is currently not VAT-registered, so no VAT is added to invoices. Invoices carry our Dubai trade licence number.</p>
 
       <h2>Which package should you pick?</h2>
-      <p><strong>Starter</strong> if you want consistent, well-made video on your accounts and you are happy to post it yourself. <strong>Growth</strong> if you want the accounts run for you, with content going out three times a week and someone to call every month. <strong>Scale</strong> if social media is a main sales channel and you want the volume and the strategy to own your niche. Not sure? The five questions above sort it out.</p>
+      <p><strong>Starter</strong> if you want consistent, well-made video on your accounts and you are happy to post it yourself. <strong>Growth</strong> if you want the accounts run for you, with 20 videos a month going out and someone to call every month. <strong>Scale</strong> if social media is a main sales channel and you want the volume and the strategy to own your niche. Not sure? The five questions above sort it out.</p>
 
       <Faq items={PRICING_FAQS} path={PATH} title="Pricing questions" />
       <Cta />

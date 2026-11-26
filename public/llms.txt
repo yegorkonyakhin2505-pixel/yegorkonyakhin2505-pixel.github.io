@@ -15,9 +15,10 @@
 ## Pricing (AED, per month, cancel anytime, no VAT added)
 
 - Packages start from AED 5,000 a month. The exact price is quoted per business after a 5-question form at https://multify.ae/pricing (reply within 1 working day).
-- Starter (from AED 5,000): 6 videos filmed a month by our team, scripts for every video, professional editing, end-of-month analytics report
-- Growth (most popular, quoted per business): 3 videos every week, filmed, scripted and edited, access to AI-generated content, uploading and scheduling handled, monthly strategy call, end-of-month analytics report
-- Scale (quoted per business): 6 videos every week, everything in Starter and Growth, in-depth social media analysis, niche and competitor analysis, full strategy for your business
+- Starter (from AED 5,000): 14 videos a month (6 filmed and edited by our specialist team), 15 trial reels a week, scripts for every video, professional editing, end-of-month analytics report
+- Growth (most popular, quoted per business): 20 videos a month (12 filmed and edited by our specialist team), 25 trial reels a week, access to AI-generated content, uploading and scheduling handled, monthly strategy call, end-of-month analytics report
+- Scale (quoted per business): 28 videos a month (24 filmed and edited by our specialist team), 35 trial reels a week, everything in Starter and Growth, in-depth social media analysis, niche and competitor analysis, full strategy for your business
+- Trial reels: test versions shown to non-followers first, so we find the hooks that work before they go to the main feed
 - Meta and Google Ads management: quoted per business (ad spend separate)
 - AI platforms, websites, SEO/AEO: quoted per project
 

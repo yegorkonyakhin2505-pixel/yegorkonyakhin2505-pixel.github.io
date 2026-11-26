@@ -10,7 +10,7 @@ import { BRAND, SERVICE_PAGES } from "@/lib/site";
 const page = SERVICE_PAGES[1];
 const PATH = page.path;
 const TITLE = "Short-Form Video Production in Dubai — Reels, TikTok and Shorts";
-const DESC = `${BRAND} films short-form video in Dubai: scripts, shoot days at your location, edits with captions for Reels, TikTok and Shorts. 6 to 26 videos a month from AED 5,000.`;
+const DESC = `${BRAND} films short-form video in Dubai: scripts, shoot days at your location, edits with captions for Reels, TikTok and Shorts. 14 to 28 videos a month from AED 5,000.`;
 
 export const metadata: Metadata = {
   title: "Short-Form Video Production in Dubai",
@@ -64,9 +64,9 @@ export default function VideoPage() {
       <table>
         <thead><tr><th>Package</th><th>Videos</th><th>Price</th></tr></thead>
         <tbody>
-          <tr><td>Starter</td><td>6 a month</td><td>from AED 5,000 / month</td></tr>
-          <tr><td>Growth</td><td>3 a week (about 13 a month)</td><td>quoted per business</td></tr>
-          <tr><td>Scale</td><td>6 a week (about 26 a month)</td><td>quoted per business</td></tr>
+          <tr><td>Starter</td><td>14 a month (6 filmed)</td><td>from AED 5,000 / month</td></tr>
+          <tr><td>Growth</td><td>20 a month (12 filmed)</td><td>quoted per business</td></tr>
+          <tr><td>Scale</td><td>28 a month (24 filmed)</td><td>quoted per business</td></tr>
         </tbody>
       </table>
       <p>Every package includes filming, scripts, editing and a monthly report. Answer five questions on the <Link href="/pricing">pricing page</Link> and we reply within 1 working day with your price. Event films, podcast series and longer brand films are quoted per project.</p>
